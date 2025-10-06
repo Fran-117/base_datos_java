@@ -1,4 +1,4 @@
-from flask import Flask, jsonify, request
+from flask import Flask, jsonify, render_template, request
 from flask_pymongo import PyMongo
 from bson import ObjectId
 
@@ -59,8 +59,8 @@ def delete_user(user_id): #Elimina el usuario y manda mensaje de confirmación
 
 
 @app.route('/')
-def home():
-    return "!LA API ESTÁ FUNCIONANDO¡"
+def index():
+    return render_template('index.html')
 
 if __name__ == '__main__':
     app.run(debug=True)
