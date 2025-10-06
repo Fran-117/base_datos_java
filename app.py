@@ -57,5 +57,10 @@ def delete_user(user_id): #Elimina el usuario y manda mensaje de confirmación
     mongo.db.users.delete_one({"_id": ObjectId(user_id)})
     return jsonify({"message": "Usuario eliminado"}), 200
 
+
+@app.route('/')
+def home():
+    return "!LA API ESTÁ FUNCIONANDO¡"
+
 if __name__ == '__main__':
     app.run(debug=True)
