@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es"> <!-- Define el idioma en Español-->
+<head>
+    <meta cherset="UTF-8"> <!-- Hace que acentos, carac_especiales se vean bien-->
+    <title>CRUD con Java</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapser;
+            padding: 8px;
+        }
+    </style> <!--Define los estilos CSS internos, donde border y demas hace orden y líneas visibles-->
+</head>
+
+<body>
+    <h1>USUARIOS</h1>
+
+    <table id="userTable"> <!--Tabla para mostrar los usuarios-->
+        <thead> <!--Encabezado de la tabla-->
+            <tr><!--Fila de la tabla-->
+                <th>NOMBRE</th> <!--Encabezado de la columna-->
+                <th>EMAIL</th>
+                <th>ACCIONES</th>
+            </tr>
+        </thead>
+        <tbody></tbody> <!--Cuerpo de la tabla, donde se llenan los datos-->
+    </table>
+
+    <h2>AGREGAR UN USUARIO</h2> <!--Formulario para agregar un usuario-->
+    <form id="userFrom">
+        <input type="text" id="name" placeholder="Nombre" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <button type="sumbit">AGREGAR</button>
+    </form>
+
+
+    <script src="main.js"></script> <!--Enlace al archivo JavaScript externo-->
+</body>
+</html>
