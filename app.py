@@ -7,7 +7,6 @@ from flask_cors import CORS
 app = Flask(__name__)
 CORS(app)
 
-app = Flask(__name__)
 app.config["MONGO_URI"]= "mongodb://localhost:27017/segunda_base_java"
 mongo = PyMongo(app)
 
